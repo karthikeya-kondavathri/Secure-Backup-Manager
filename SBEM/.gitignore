@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Private Keys & Secrets - NEVER COMMIT
+keys/private/
+*.pem
+*.key
+*.p12
+*.pfx
+!keys/public/*.pem
+.env
+*.env.local
+
+# Runtime Storage & Logs
+secure_storage/backups/*
+!secure_storage/backups/.gitkeep
+secure_storage/backup_logs/*
+!secure_storage/backup_logs/.gitkeep
+*.db
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+.env
+*.pem
+keys/private/
+recovered_files/
+temp_work/
+logs/
+tmp-archive/
+StorageSolution/.git/

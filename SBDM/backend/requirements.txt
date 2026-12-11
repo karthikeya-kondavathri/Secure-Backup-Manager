@@ -1,0 +1,32 @@
+# Core Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# Database & Migrations
+sqlalchemy>=2.0.35
+pymysql>=1.1.1
+alembic>=1.13.3
+
+# Validation & Settings
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.1
+
+# Cryptography & Security
+cryptography>=43.0.1
+argon2-cffi>=23.1.0
+PyJWT>=2.9.0
+
+# Remote Server Connectors
+paramiko>=3.5.0
+smbprotocol>=1.14.0
+httpx>=0.27.2
+
+# File Type & Verification
+filetype>=1.2.0
+
+# Testing
+pytest>=8.3.3
+pytest-asyncio>=0.24.0
+pytest-cov>=5.0.0

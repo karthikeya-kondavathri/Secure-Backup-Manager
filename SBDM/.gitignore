@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Secrets & Keys (NEVER commit private keys, credentials, or .env)
+.env
+.env.local
+keys/*.pem
+keys/*.key
+keys/*.enc
+keys/*.json
+!keys/README.md
+
+# Runtime data & logs
+logs/
+*.log
+temp_recovery/
+recovered_files/
+encrypted_objects/
+sample_data/runtime/
+
+# IDE
+.vscode/
+.idea/
+*.swp

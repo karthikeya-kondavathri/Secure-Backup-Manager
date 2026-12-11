@@ -1,0 +1,67 @@
+{
+  "source_server_id": "PRODUCTION-DC",
+  "source_path": "D:/Project/Backup-manager/SBEM/sample_data/source_server",
+  "yearly_folder_mode": true,
+  "include_years": [],
+  "include_directories": [],
+  "exclude_directories": [
+    "Temp",
+    "Cache",
+    ".git"
+  ],
+  "include_extensions": [
+    ".pdf",
+    ".docx",
+    ".xlsx",
+    ".jpg",
+    ".png",
+    ".txt",
+    ".csv",
+    ".json",
+    ".zip"
+  ],
+  "exclude_extensions": [
+    ".exe",
+    ".dll",
+    ".bat",
+    ".ps1",
+    ".vbs",
+    ".tmp"
+  ],
+  "recursive": true,
+  "max_file_size_mb": 500,
+  "stop_on_corrupted_file": true,
+  "backup_destination": "D:/Project/Backup-manager/SBEM/secure_storage",
+  "sftp_destination": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 22,
+    "username": "sbem_sftp",
+    "auth_method": "key",
+    "password": "",
+    "private_key_path": "",
+    "remote_path": "/sbem_backups",
+    "delete_local_after_verified_upload": false
+  },
+  "client_public_key_path": "D:/Project/Backup-manager/SBEM/keys/public/client_public.pem",
+  "abm_public_key_path": "D:/Project/Backup-manager/SBEM/keys/public/abm_public.pem",
+  "authorized_manifest_path": "D:/Project/Backup-manager/SBEM/config/authorized_manifest.json",
+  "malware_scanner": {
+    "provider": "auto",
+    "defender_path": "C:/Program Files/Windows Defender/MpCmdRun.exe",
+    "clamscan_path": "clamscan",
+    "strict_mode": false,
+    "enable_eicar_and_heuristic_check": true,
+    "timeout_seconds": 60
+  },
+  "retention": {
+    "keep_versions": 10,
+    "immutable_policy": true
+  },
+  "scheduler": {
+    "enabled": false,
+    "frequency": "daily",
+    "time_utc": "02:00",
+    "max_retries": 2
+  }
+}
